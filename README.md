@@ -9,6 +9,12 @@ jobs:
   generate:
     runs-on: ubuntu-latest
 
+    <div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/laurabetina/laurabetina/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation"/>
+
+</div>
+
     permissions:
       contents: write
 
