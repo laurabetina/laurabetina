@@ -94,7 +94,7 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 ## Objetivos Atuais
 
 ```bash
-┌── LAURA@DESENVOLVEDORA:~ ──────────────┐
+┌── LAURA@BETINA:~ ──────────────┐
 │                                       │
 │  > Inicializando protocolos de estudo │
 │                                       │
@@ -108,7 +108,7 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 │  [PROXIMO] Explorar novas tecnologias │
 │  [PROXIMO] Evoluir como desenvolvedora│
 │                                       │
-│  STATUS: EM CONSTANTE EVOLUCAO        │
+│  STATUS: EM EVOLUCAO        │
 │                                       │
 └───────────────────────────────────────┘
 ```
