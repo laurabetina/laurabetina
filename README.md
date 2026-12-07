@@ -115,7 +115,7 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 
 ---
 
-## Contribuicoes
+## Contribuições
 
 <div align="center">
 
@@ -125,7 +125,7 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 
 ---
 
-## Conecte-se Comigo!
+## Conecte-se Comigo! :)
 
 <div align="center">
 
