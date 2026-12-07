@@ -50,7 +50,7 @@ Acredito que tecnologia vai muito alem de escrever codigo: trata-se de criar sol
 ### Linguagens de Programacao
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,c&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,c,js&theme=dark"/>
 </div>
 
 ### Ferramentas e Tecnologias
