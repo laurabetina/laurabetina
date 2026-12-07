@@ -1,14 +1,15 @@
- <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B1B35,100:00D9FF&height=180&section=header&text=SISTEMA%20ATIVO&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=38&desc=PERFIL%20DE%20DESENVOLVEDORA%20INICIALIZADO&descAlignY=60&descSize=13"/>
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Ola%2C+mundo!+Eu+sou+Laura;Estudante+de+ADS+%7C+Futura+Desenvolvedora;Transformando+ideias+em+tecnologia;Explorando+codigo%2C+inovacao+e+robotica"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171217,50:49343F,100:C49AAA&height=180&section=header&text=SISTEMA%20ATIVO&fontSize=42&fontColor=E8D9DF&animation=fadeIn&fontAlignY=38&desc=PERFIL%20DE%20DESENVOLVEDORA%20INICIALIZADO&descAlignY=60&descSize=13"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=C49AAA&center=true&vCenter=true&width=650&lines=Ola%2C+mundo!+Eu+sou+Laura;Estudante+de+ADS+%7C+Futura+Desenvolvedora;Transformando+ideias+em+tecnologia;Explorando+codigo%2C+inovacao+e+robotica"/>
 
 <br>
 
-![GitHub](https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF)
-![ADS](https://img.shields.io/badge/Estudante%20de%20ADS-050816?style=for-the-badge&logo=academia&logoColor=00E5FF)
-![Tecnologia](https://img.shields.io/badge/Tecnologia-050816?style=for-the-badge&logo=probot&logoColor=00E5FF)
+![GitHub](https://img.shields.io/badge/GitHub-171217?style=for-the-badge&logo=github&logoColor=C49AAA)
+![ADS](https://img.shields.io/badge/Estudante%20de%20ADS-171217?style=for-the-badge&logo=academia&logoColor=C49AAA)
+![Tecnologia](https://img.shields.io/badge/Tecnologia-171217?style=for-the-badge&logo=probot&logoColor=C49AAA)
 
 </div>
 
@@ -67,11 +68,11 @@ Acredito que tecnologia vai muito alem de escrever codigo: trata-se de criar sol
 
 <div align="center">
 
-![VS Code](https://img.shields.io/badge/VS_Code-050816?style=for-the-badge&logo=visualstudiocode&logoColor=00E5FF)
-![Git](https://img.shields.io/badge/Git-050816?style=for-the-badge&logo=git&logoColor=FF6B35)
-![GitHub](https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![Figma](https://img.shields.io/badge/Figma-050816?style=for-the-badge&logo=figma&logoColor=F24E1E)
-![Arduino](https://img.shields.io/badge/Arduino-050816?style=for-the-badge&logo=arduino&logoColor=00D9A6)
+![VS Code](https://img.shields.io/badge/VS_Code-171217?style=for-the-badge&logo=visualstudiocode&logoColor=C49AAA)
+![Git](https://img.shields.io/badge/Git-171217?style=for-the-badge&logo=git&logoColor=9B7185)
+![GitHub](https://img.shields.io/badge/GitHub-171217?style=for-the-badge&logo=github&logoColor=E8D9DF)
+![Figma](https://img.shields.io/badge/Figma-171217?style=for-the-badge&logo=figma&logoColor=C49AAA)
+![Arduino](https://img.shields.io/badge/Arduino-171217?style=for-the-badge&logo=arduino&logoColor=9B7185)
 
 </div>
 
@@ -125,13 +126,13 @@ Exploração da conexão entre software e hardware por meio do pensamento comput
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=laurabetina&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&include_all_commits=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=laurabetina&show_icons=true&theme=dark&hide_border=true&bg_color=171217&title_color=C49AAA&icon_color=9B7185&text_color=E8D9DF&include_all_commits=true"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laurabetina&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=C9D1D9"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laurabetina&layout=compact&theme=dark&hide_border=true&bg_color=171217&title_color=C49AAA&text_color=E8D9DF"/>
 
 <br><br>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=laurabetina&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=laurabetina&theme=dark&hide_border=true&background=171217&ring=C49AAA&fire=9B7185&currStreakLabel=C49AAA"/>
 
 </div>
 
@@ -141,7 +142,7 @@ Exploração da conexão entre software e hardware por meio do pensamento comput
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=laurabetina&bg_color=050816&color=00E5FF&line=00B8D9&point=FFFFFF&area=true&hide_border=true&custom_title=ATIVIDADE%20NO%20SISTEMA"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=laurabetina&bg_color=171217&color=C49AAA&line=9B7185&point=E8D9DF&area=true&hide_border=true&custom_title=ATIVIDADE%20NO%20SISTEMA"/>
 
 </div>
 
@@ -151,7 +152,7 @@ Exploração da conexão entre software e hardware por meio do pensamento comput
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=laurabetina&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=laurabetina&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=10"/>
 
 </div>
 
@@ -173,15 +174,15 @@ Exploração da conexão entre software e hardware por meio do pensamento comput
 <div align="center">
 
 <a href="https://github.com/laurabetina" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-171217?style=for-the-badge&logo=github&logoColor=E8D9DF" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/marialaurabetina/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-171217?style=for-the-badge&logo=linkedin&logoColor=C49AAA" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:mlaurabetina07@gmail.com">
-  <img src="https://img.shields.io/badge/E--mail-050816?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-mail"/>
+  <img src="https://img.shields.io/badge/E--mail-171217?style=for-the-badge&logo=gmail&logoColor=9B7185" alt="E-mail"/>
 </a>
 
 <br><br>
@@ -190,7 +191,7 @@ Exploração da conexão entre software e hardware por meio do pensamento comput
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:050816&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C49AAA,100:171217&height=100&section=footer"/>
 
 <sub>STATUS DO SISTEMA: ONLINE // DESENVOLVIDO POR LAURA</sub>
 
