@@ -99,16 +99,16 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 │  > Inicializando protocolos de estudo │
 │                                       │
 │  [ATIVO] Desenvolvimento em Python    │
-│  [ATIVO] Logica de programacao         │
+│  [ATIVO] Logica de programacao        │
 │  [ATIVO] Git e GitHub                 │
 │  [ATIVO] Desenvolvimento de software  │
-│  [ATIVO] Robotica e inovacao           │
+│  [ATIVO] Robotica e inovacao          │
 │                                       │
 │  [PROXIMO] Criar projetos de impacto  │
 │  [PROXIMO] Explorar novas tecnologias │
 │  [PROXIMO] Evoluir como desenvolvedora│
 │                                       │
-│  STATUS: EM EVOLUCAO        │
+│  STATUS: EM EVOLUCAO                  │
 │                                       │
 └───────────────────────────────────────┘
 ```
