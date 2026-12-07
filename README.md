@@ -111,27 +111,6 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 │  STATUS: EM EVOLUCAO                  │
 │                                       │
 └───────────────────────────────────────┘
-```
-
----
-
-## Atividade e Contribuicoes
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=laurabetina&bg_color=171217&color=C49AAA&line=9B7185&point=E8D9DF&area=true&hide_border=true&custom_title=MINHAS%20CONTRIBUICOES"/>
-
-</div>
-
----
-
-## Conquistas no GitHub
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=laurabetina&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=10"/>
-
-</div>
 
 ---
 
