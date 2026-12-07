@@ -1,62 +1,61 @@
+ <div align="center">
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B1B35,100:00D9FF&height=180&section=header&text=SISTEMA%20ATIVO&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=38&desc=PERFIL%20DE%20DESENVOLVEDORA%20INICIALIZADO&descAlignY=60&descSize=13"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B1B35,100:00D9FF&height=180&section=header&text=SYSTEM%20ONLINE&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20PROFILE%20INITIALIZED&descAlignY=60&descSize=13"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Hello%2C+world!+I'm+Laura;ADS+Student+%7C+Future+Developer;Building+ideas+into+technology;Exploring+code%2C+innovation+%26+robotics"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Ola%2C+mundo!+Eu+sou+Laura;Estudante+de+ADS+%7C+Futura+Desenvolvedora;Transformando+ideias+em+tecnologia;Explorando+codigo%2C+inovacao+e+robotica"/>
 
 <br>
 
 ![GitHub](https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF)
-![ADS](https://img.shields.io/badge/ADS%20Student-050816?style=for-the-badge&logo=academia&logoColor=00E5FF)
-![Technology](https://img.shields.io/badge/Technology-050816?style=for-the-badge&logo=probot&logoColor=00E5FF)
+![ADS](https://img.shields.io/badge/Estudante%20de%20ADS-050816?style=for-the-badge&logo=academia&logoColor=00E5FF)
+![Tecnologia](https://img.shields.io/badge/Tecnologia-050816?style=for-the-badge&logo=probot&logoColor=00E5FF)
 
 </div>
 
 ---
 
-## `01 // ABOUT ME`
+## `01 // SOBRE MIM`
 
 ```yaml
-name: Laura Betina
-role: Software Development Student
-education: Analysis and Systems Development
-institution: CESAR School
-location: Recife, Brazil
+nome: Laura Betina
+atuacao: Estudante de Desenvolvimento de Software
+formacao: Analise e Desenvolvimento de Sistemas
+instituicao: CESAR School
+localizacao: Recife, Brasil
 
-interests:
-  - Software Development
-  - Technology & Innovation
-  - Robotics
-  - Physical Computing
-  - Problem Solving
+interesses:
+  - Desenvolvimento de Software
+  - Tecnologia e Inovacao
+  - Robotica
+  - Computacao Fisica
+  - Resolucao de Problemas
 
-currently_learning:
+estudando_atualmente:
   - Python
   - C
-  - Programming Logic
-  - Git & GitHub
+  - Logica de Programacao
+  - Git e GitHub
 
-mindset: "Turning curiosity into solutions."
+mentalidade: "Transformando curiosidade em solucoes."
 ```
 
-I'm an ADS student passionate about technology, innovation and the endless possibilities of programming.
+Sou estudante de Analise e Desenvolvimento de Sistemas e apaixonada por tecnologia, inovacao e pelas infinitas possibilidades da programacao.
 
-Currently exploring software development, building projects, learning new technologies and connecting creativity with problem-solving.
+Atualmente, estou explorando o desenvolvimento de software, construindo projetos, aprendendo novas tecnologias e conectando criatividade com resolucao de problemas.
 
-I believe technology is more than writing code: it's about creating solutions that make a difference.
+Acredito que tecnologia vai muito alem de escrever codigo: trata-se de criar solucoes capazes de fazer a diferenca.
 
 ---
 
-## `02 // TECH STACK`
+## `02 // TECNOLOGIAS`
 
-### Programming Languages
+### Linguagens de Programacao
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,c&theme=dark"/>
 </div>
 
-### Tools & Technologies
+### Ferramentas e Tecnologias
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,arduino&theme=dark"/>
@@ -64,7 +63,7 @@ I believe technology is more than writing code: it's about creating solutions th
 
 ---
 
-## `03 // DEVELOPMENT TOOLS`
+## `03 // FERRAMENTAS DE DESENVOLVIMENTO`
 
 <div align="center">
 
@@ -78,51 +77,51 @@ I believe technology is more than writing code: it's about creating solutions th
 
 ---
 
-## `04 // FEATURED PROJECTS`
+## `04 // PROJETOS EM DESTAQUE`
 
-### 💊 BULA
+### 💊 BULA — Acessibilidade na Informacao sobre Medicamentos
 
-An accessibility-focused project designed to make medication information easier to understand through simplified language and audio resources.
+Projeto voltado à acessibilidade, desenvolvido para tornar as informações sobre medicamentos mais compreensíveis por meio de linguagem simplificada e recursos de áudio.
 
-**Focus:** Accessibility, technology and social impact.
+**Foco:** Acessibilidade, tecnologia e impacto social.
 
-### 🌱 RITA
+### 🌱 RITA — Conectando Agricultura e Logística
 
-A project focused on connecting family farmers with transportation and institutions, helping improve agricultural distribution.
+Projeto voltado à conexão entre agricultores familiares, transporte e instituições, buscando facilitar a distribuição da produção agrícola.
 
-**Focus:** Innovation, logistics and social impact.
+**Foco:** Inovação, logística e impacto social.
 
-### 🤖 Physical Computing
+### 🤖 Computação Física
 
-Exploring the connection between software and hardware through computational thinking, electronics and creative technological solutions.
+Exploração da conexão entre software e hardware por meio do pensamento computacional, eletrônica e desenvolvimento de soluções tecnológicas criativas.
 
 ---
 
-## `05 // CURRENT OBJECTIVES`
+## `05 // OBJETIVOS ATUAIS`
 
 ```bash
-┌── LAURA@DEVELOPER:~ ──────────────────┐
-│                                      │
-│  > Initializing learning protocols...│
-│                                      │
-│  [ACTIVE] Python development         │
-│  [ACTIVE] Programming logic          │
-│  [ACTIVE] Git & GitHub               │
-│  [ACTIVE] Software development       │
-│  [ACTIVE] Robotics & innovation      │
-│                                      │
-│  [NEXT] Build impactful projects     │
-│  [NEXT] Explore new technologies     │
-│  [NEXT] Grow as a developer          │
-│                                      │
-│  STATUS: CONSTANTLY EVOLVING         │
-│                                      │
-└──────────────────────────────────────┘
+┌── LAURA@DESENVOLVEDORA:~ ──────────────┐
+│                                       │
+│  > Inicializando protocolos de estudo │
+│                                       │
+│  [ATIVO] Desenvolvimento em Python    │
+│  [ATIVO] Logica de programacao         │
+│  [ATIVO] Git e GitHub                 │
+│  [ATIVO] Desenvolvimento de software  │
+│  [ATIVO] Robotica e inovacao           │
+│                                       │
+│  [PROXIMO] Criar projetos de impacto  │
+│  [PROXIMO] Explorar novas tecnologias │
+│  [PROXIMO] Evoluir como desenvolvedora│
+│                                       │
+│  STATUS: EM CONSTANTE EVOLUCAO        │
+│                                       │
+└───────────────────────────────────────┘
 ```
 
 ---
 
-## `06 // GITHUB ANALYTICS`
+## `06 // ESTATISTICAS DO GITHUB`
 
 <div align="center">
 
@@ -138,17 +137,17 @@ Exploring the connection between software and hardware through computational thi
 
 ---
 
-## `07 // CONTRIBUTION ACTIVITY`
+## `07 // ATIVIDADE E CONTRIBUICOES`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=laurabetina&bg_color=050816&color=00E5FF&line=00B8D9&point=FFFFFF&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20LOG"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=laurabetina&bg_color=050816&color=00E5FF&line=00B8D9&point=FFFFFF&area=true&hide_border=true&custom_title=ATIVIDADE%20NO%20SISTEMA"/>
 
 </div>
 
 ---
 
-## `08 // GITHUB TROPHIES`
+## `08 // CONQUISTAS NO GITHUB`
 
 <div align="center">
 
@@ -158,33 +157,34 @@ Exploring the connection between software and hardware through computational thi
 
 ---
 
-## `09 // CONTRIBUTION SNAKE`
+## `09 // ANIMACAO DA COBRINHA`
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/laurabetina/laurabetina/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
+<img width="100%" src="https://raw.githubusercontent.com/laurabetina/laurabetina/output/github-contribution-grid-snake-dark.svg" alt="Animacao da cobrinha das contribuicoes do GitHub"/>
 
 </div>
 
 ---
 
-## `10 // CONNECT WITH ME`
+
+## `10 // CONECTE-SE COMIGO`
 
 <div align="center">
 
-<a href="https://github.com/laurabetina">
-<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<a href="https://github.com/laurabetina" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
 </a>
 
-<a href="https://www.linkedin.com/in/marialaurabetina/">
-<img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
+<a href="https://www.linkedin.com/in/marialaurabetina/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:mlaurabetina07@gmail.com">
+  <img src="https://img.shields.io/badge/E--mail-050816?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-mail"/>
 </a>
 
 <br><br>
-
-**Always learning. Always building. Always evolving.**
-
-</div>
 
 ---
 
@@ -192,8 +192,8 @@ Exploring the connection between software and hardware through computational thi
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:050816&height=100&section=footer"/>
 
-<sub>SYSTEM STATUS: ONLINE // DESIGNED & DEVELOPED BY LAURA</sub>
+<sub>STATUS DO SISTEMA: ONLINE // DESENVOLVIDO POR LAURA</sub>
 
-<sub>"The future is built one line of code at a time."</sub>
+<sub>"O futuro é construído uma linha de código por vez."</sub>
 
 </div>
