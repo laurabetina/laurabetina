@@ -19,7 +19,6 @@
 
 ```yaml
 nome: Laura Betina
-atuacao: Estudante de Desenvolvimento de Software
 formacao: Analise e Desenvolvimento de Sistemas
 instituicao: CESAR School
 localizacao: Recife, Brasil
@@ -27,15 +26,13 @@ localizacao: Recife, Brasil
 interesses:
   - Desenvolvimento de Software
   - Tecnologia e Inovacao
-  - Robotica
-  - Computacao Fisica
   - Resolucao de Problemas
 
 estudando_atualmente:
   - Python
   - C
+  - JAVA Script
   - Logica de Programacao
-  - Git e GitHub
 
 mentalidade: "Transformando curiosidade em solucoes."
 ```
