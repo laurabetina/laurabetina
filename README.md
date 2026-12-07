@@ -89,10 +89,6 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 
 **Foco:** Inovação, logística e impacto social.
 
-### 🤖 Computação Física
-
-Exploração da conexão entre software e hardware por meio do pensamento computacional, eletrônica e desenvolvimento de soluções tecnológicas criativas.
-
 ---
 
 ## `05 // OBJETIVOS ATUAIS`
