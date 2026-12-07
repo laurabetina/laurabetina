@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171217,50:49343F,100:C49AAA&height=180&section=header&text=INICIANDO%20SISTEMA&fontSize=42&fontColor=E8D9DF&animation=fadeIn&fontAlignY=50"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=C49AAA&center=true&vCenter=true&width=650&lines=Ola%2C+mundo!+Eu+sou+Laura;Estudante+de+Analise+e+Desenvolvimento+de+Sistemas;Transformando+ideias+em+tecnologia;Explorando+codigo%2C+inovacao+e+robotica"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=C49AAA&center=true&vCenter=true&width=650&lines=Ola%2C+mundo;Estudante+de+Analise+e+Desenvolvimento+de+Sistemas;Transformando+ideias+em+tecnologia;Explorando+codigo%2C+inovacao+e+robotica"/>
 
 <br>
 
@@ -142,8 +142,6 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 </a>
 
 <br><br>
-
-**Sempre aprendendo. Sempre construindo. Sempre evoluindo.**
 
 </div>
 
