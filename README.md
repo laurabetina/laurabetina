@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171217,50:49343F,100:C49AAA&height=180&section=header&text=SISTEMA%20ATIVO&fontSize=42&fontColor=E8D9DF&animation=fadeIn&fontAlignY=38&desc=PERFIL%20DE%20DESENVOLVEDORA%20INICIALIZADO&descAlignY=60&descSize=13"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171217,50:49343F,100:C49AAA&height=180&section=header&text=INICIANDO%20SISTEMA&fontSize=42&fontColor=E8D9DF&animation=fadeIn&fontAlignY=50"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=C49AAA&center=true&vCenter=true&width=650&lines=Ola%2C+mundo!+Eu+sou+Laura;Estudante+de+ADS+%7C+Futura+Desenvolvedora;Transformando+ideias+em+tecnologia;Explorando+codigo%2C+inovacao+e+robotica"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=C49AAA&center=true&vCenter=true&width=650&lines=Ola%2C+mundo!+Eu+sou+Laura;Estudante+de+Analise+e+Desenvolvimento+de+Sistemas;Transformando+ideias+em+tecnologia;Explorando+codigo%2C+inovacao+e+robotica"/>
 
 <br>
 
@@ -15,7 +15,7 @@
 
 ---
 
-## `01 // SOBRE MIM`
+## Sobre mim
 
 ```yaml
 nome: Laura Betina
@@ -31,7 +31,7 @@ interesses:
 estudando_atualmente:
   - Python
   - C
-  - JAVA Script
+  - JavaScript
   - Logica de Programacao
 
 mentalidade: "Transformando curiosidade em solucoes."
@@ -45,7 +45,7 @@ Acredito que tecnologia vai muito alem de escrever codigo: trata-se de criar sol
 
 ---
 
-## `02 // TECNOLOGIAS`
+## Tecnologias
 
 ### Linguagens de Programacao
 
@@ -61,7 +61,7 @@ Acredito que tecnologia vai muito alem de escrever codigo: trata-se de criar sol
 
 ---
 
-## `03 // FERRAMENTAS DE DESENVOLVIMENTO`
+## Ferramentas de Desenvolvimento
 
 <div align="center">
 
@@ -75,7 +75,7 @@ Acredito que tecnologia vai muito alem de escrever codigo: trata-se de criar sol
 
 ---
 
-## `04 // PROJETOS EM DESTAQUE`
+## Projetos em Destaque
 
 ### 💊 BULA — Acessibilidade na Informacao sobre Medicamentos
 
@@ -91,7 +91,7 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 
 ---
 
-## `05 // OBJETIVOS ATUAIS`
+## Objetivos Atuais
 
 ```bash
 ┌── LAURA@DESENVOLVEDORA:~ ──────────────┐
@@ -115,33 +115,17 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 
 ---
 
-## `06 // ESTATISTICAS DO GITHUB`
+## Atividade e Contribuicoes
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=laurabetina&show_icons=true&theme=dark&hide_border=true&bg_color=171217&title_color=C49AAA&icon_color=9B7185&text_color=E8D9DF&include_all_commits=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laurabetina&layout=compact&theme=dark&hide_border=true&bg_color=171217&title_color=C49AAA&text_color=E8D9DF"/>
-
-<br><br>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=laurabetina&theme=dark&hide_border=true&background=171217&ring=C49AAA&fire=9B7185&currStreakLabel=C49AAA"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=laurabetina&bg_color=171217&color=C49AAA&line=9B7185&point=E8D9DF&area=true&hide_border=true&custom_title=MINHAS%20CONTRIBUICOES"/>
 
 </div>
 
 ---
 
-## `07 // ATIVIDADE E CONTRIBUICOES`
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=laurabetina&bg_color=171217&color=C49AAA&line=9B7185&point=E8D9DF&area=true&hide_border=true&custom_title=ATIVIDADE%20NO%20SISTEMA"/>
-
-</div>
-
----
-
-## `08 // CONQUISTAS NO GITHUB`
+## Conquistas no GitHub
 
 <div align="center">
 
@@ -151,7 +135,7 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 
 ---
 
-## `09 // ANIMACAO DA COBRINHA`
+## Animacao da Cobrinha
 
 <div align="center">
 
@@ -161,8 +145,7 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 
 ---
 
-
-## `10 // CONECTE-SE COMIGO`
+## Conecte-se Comigo
 
 <div align="center">
 
@@ -179,6 +162,10 @@ Projeto voltado à conexão entre agricultores familiares, transporte e institui
 </a>
 
 <br><br>
+
+**Sempre aprendendo. Sempre construindo. Sempre evoluindo.**
+
+</div>
 
 ---
 
